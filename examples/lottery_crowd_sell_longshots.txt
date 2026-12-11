@@ -1,0 +1,27 @@
+Simulation (lottery, bot=sell_longshots, seed=7, 300 markets)
+32,311 trades
+
+  who                 traders         P&L  per trader    ahead
+  informed                 10      52,399       5,240   10/10
+  noise                    20     -16,147        -807    0/20
+  longshot                 50     -21,946        -439    0/50
+  momentum                  5      -4,894        -979    0/5
+  market maker              1      -9,437             (worst case -20,794)
+  fees (exchange)                       0
+  your bot                  1          24   258 trades, +1.9% on 1,290 risked
+
+  calibration (price vs how often YES won)
+      0-10 c  n=    122  avg price 0.075  won 0.049
+     10-20 c  n=    991  avg price 0.159  won 0.051
+     20-30 c  n=  2,937  avg price 0.248  won 0.139
+     30-40 c  n=  2,299  avg price 0.348  won 0.317
+     40-50 c  n=  1,970  avg price 0.447  won 0.444
+     50-60 c  n=  2,371  avg price 0.543  won 0.543
+     60-70 c  n=  2,518  avg price 0.651  won 0.718
+     70-80 c  n=  3,463  avg price 0.754  won 0.856
+     80-90 c  n=  1,205  avg price 0.842  won 0.928
+     90-100c  n=    124  avg price 0.928  won 0.927
+
+  price discovery (Brier error by tenth of the market's life; lower is better)
+    market  0.222 0.191 0.189 0.183 0.180 0.173 0.159 0.148 0.139 0.127
+    best    0.169 0.150 0.136 0.129 0.118 0.114 0.104 0.098 0.077 0.044
