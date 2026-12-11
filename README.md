@@ -44,6 +44,6 @@ Sample output is in `examples/`.
 
 ## Want to test on real markets?
 
-This simulator is the free part of the [Prediction Market Research Kit](https://dylancook8.gumroad.com/l/research-kit), which adds backtests that run on settled Kalshi markets at real bid/ask prices with fees and out-of-sample holdouts, a makers-vs-takers analysis, weather-market tools, and a guide to the seven ways backtests lie.
+This simulator is the free part of the [Prediction Market Research Kit](https://dylancook8.gumroad.com/l/research-kit), which adds backtests on real prediction-market data at real bid/ask prices with fees and out-of-sample holdouts, a makers-vs-takers analysis, weather-market tools, and a guide to the seven ways backtests lie.
 
 MIT licensed. Research and education only, not financial advice. Built by Dylan Cook, quantitative finance at Stevens Institute of Technology.
